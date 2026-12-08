@@ -1,0 +1,11 @@
+{
+  "name": "anqar-docs",
+  "displayName": "Anqar Docs by NeuralQ",
+  "version": "1.0.0",
+  "description": "Search and summarise your local PDFs, Word documents, text and Markdown files. Read-only, runs on your computer, uploads nothing.",
+  "author": {"name": "NeuralQ Systems Private Limited", "email": "admin@neuralq.in", "url": "https://neuralq.in"},
+  "homepage": "https://neuralq.in/anqar-docs",
+  "repository": "https://github.com/shivank-codes/anqar-docs-claude",
+  "license": "MIT",
+  "keywords": ["pdf", "docx", "documents", "search", "summarise", "local", "offline", "neuralq"]
+}
