@@ -2,7 +2,7 @@
 
 Search and summarise your own documents with Claude: PDF, Word (DOCX), TXT and Markdown files in the folder you are working in.
 
-![Anqar Docs](icon.png)
+![Anqar Docs](.claude-plugin/icon.png)
 
 ## Use it
 
