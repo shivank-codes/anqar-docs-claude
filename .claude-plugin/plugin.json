@@ -21,5 +21,8 @@
     "offline",
     "neuralq"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://neuralq.in/anqar-docs/privacy",
+  "supportUrl": "https://github.com/shivank-codes/anqar-docs-claude/issues",
+  "documentationUrl": "https://github.com/shivank-codes/anqar-docs-claude#readme"
 }
