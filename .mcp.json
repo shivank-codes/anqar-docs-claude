@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "anqar-docs": {
-      "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/cli.js", "serve"]
-    }
-  }
-}

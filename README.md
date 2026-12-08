@@ -14,22 +14,15 @@ Open Claude Code (or a local Cowork session) in a folder of documents and ask, f
 
 Claude searches the folder, reads the matching pages and answers with the file name and page for each fact.
 
-## Tools
+## What it reads, stores and sends
 
-| Tool | What it does |
-| --- | --- |
-| `search_docs` | Full-text search (BM25) across the folder; returns file, page and a snippet |
-| `list_docs` | Lists indexed documents with page counts; flags scanned PDFs that have no text |
-| `read_doc` | Returns the text of a document, or only the pages you ask for |
+- This plugin is a skill only. It uses Claude's own file tools to read supported files under the current folder.
+- It stores nothing and runs no code of its own.
+- It sends nothing over the network. There is no telemetry, no account and no NeuralQ server. Text you ask about is returned to Claude in your conversation, as with any file Claude reads.
 
-All three tools are read-only. The plugin cannot change, move or delete files.
+## Optional: full-text index connector
 
-## What it runs, stores and sends
-
-- Runs a local MCP server: `node dist/cli.js serve` (source in `dist/`, readable JavaScript compiled from TypeScript). Dependencies install from `package-lock.json`: the MCP SDK, Mozilla pdf.js (PDF text), mammoth (DOCX text) and zod.
-- Reads supported files under the current folder. It skips hidden folders, `node_modules`, symbolic links and files over 100 MB, so it never follows a link outside the folder.
-- Stores a search index at `.anqar/index.json` inside that folder. Delete the folder to remove it.
-- Sends nothing over the network. There is no telemetry, no account and no NeuralQ server. Text you ask about is returned to Claude in your conversation, as with any file Claude reads.
+For BM25 search across large folders, install the Anqar Docs connector, a local read-only MCP server with `search_docs`, `list_docs` and `read_doc` tools. It lives on the [`mcp` branch](https://github.com/shivank-codes/anqar-docs-claude/tree/mcp) of this repository (`claude plugin install` from that branch, or the `.mcpb` bundle for Claude Desktop).
 
 Privacy policy: https://neuralq.in/anqar-docs/privacy · Support: admin@neuralq.in
 
